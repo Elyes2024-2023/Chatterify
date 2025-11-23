@@ -1,0 +1,455 @@
+src\chatterify\Main.java:6: error: package javafx.application does not exist
+import javafx.application.Application;
+                         ^
+src\chatterify\Main.java:7: error: package javafx.application does not exist
+import javafx.application.Platform;
+                         ^
+src\chatterify\Main.java:8: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src\chatterify\Main.java:11: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src\chatterify\Main.java:18: error: cannot find symbol
+public class Main extends Application {
+                          ^
+  symbol: class Application
+src\chatterify\Main.java:23: error: cannot find symbol
+    private TextArea chatDisplay;
+            ^
+  symbol:   class TextArea
+  location: class Main
+src\chatterify\Main.java:24: error: cannot find symbol
+    private TextField userInput;
+            ^
+  symbol:   class TextField
+  location: class Main
+src\chatterify\Main.java:27: error: cannot find symbol
+    public void start(Stage primaryStage) {
+                      ^
+  symbol:   class Stage
+  location: class Main
+src\chatterify\Main.java:80: error: cannot find symbol
+    private void handleUserInput(Stage primaryStage) {
+                                 ^
+  symbol:   class Stage
+  location: class Main
+src\chatterify\Main.java:114: error: cannot find symbol
+    private void launchTicTacToe(Stage stage) {
+                                 ^
+  symbol:   class Stage
+  location: class Main
+src\chatterify\Main.java:123: error: cannot find symbol
+    private void launchQuickMath(Stage stage) {
+                                 ^
+  symbol:   class Stage
+  location: class Main
+src\chatterify\Main.java:132: error: cannot find symbol
+    private void launchGuessWord(Stage stage) {
+                                 ^
+  symbol:   class Stage
+  location: class Main
+src\chatterify\Main.java:9: error: package javafx.scene.control does not exist
+import javafx.scene.control.*;
+^
+src\chatterify\Main.java:10: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.*;
+^
+src\chatterify\games\GuessWord.java:3: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src\chatterify\games\GuessWord.java:5: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.VBox;
+                          ^
+src\chatterify\games\GuessWord.java:6: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src\chatterify\games\GuessWord.java:26: error: cannot find symbol
+    private Label wordLabel;
+            ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:27: error: cannot find symbol
+    private Label guessedLabel;
+            ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:28: error: cannot find symbol
+    private TextField letterField;
+            ^
+  symbol:   class TextField
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:29: error: cannot find symbol
+    private Button guessButton;
+            ^
+  symbol:   class Button
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:30: error: cannot find symbol
+    private Button backButton;
+            ^
+  symbol:   class Button
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:31: error: cannot find symbol
+    private Stage stage;
+            ^
+  symbol:   class Stage
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:34: error: cannot find symbol
+    public void start(Stage primaryStage, Runnable onEndCallback) {
+                      ^
+  symbol:   class Stage
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:4: error: package javafx.scene.control does not exist
+import javafx.scene.control.*;
+^
+src\chatterify\games\QuickMath.java:3: error: package javafx.application does not exist
+import javafx.application.Platform;
+                         ^
+src\chatterify\games\QuickMath.java:4: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src\chatterify\games\QuickMath.java:6: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.VBox;
+                          ^
+src\chatterify\games\QuickMath.java:7: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src\chatterify\games\QuickMath.java:22: error: cannot find symbol
+    private Label questionLabel;
+            ^
+  symbol:   class Label
+  location: class QuickMath
+src\chatterify\games\QuickMath.java:23: error: cannot find symbol
+    private TextField answerField;
+            ^
+  symbol:   class TextField
+  location: class QuickMath
+src\chatterify\games\QuickMath.java:24: error: cannot find symbol
+    private Button submitButton;
+            ^
+  symbol:   class Button
+  location: class QuickMath
+src\chatterify\games\QuickMath.java:25: error: cannot find symbol
+    private Button backButton;
+            ^
+  symbol:   class Button
+  location: class QuickMath
+src\chatterify\games\QuickMath.java:26: error: cannot find symbol
+    private Stage stage;
+            ^
+  symbol:   class Stage
+  location: class QuickMath
+src\chatterify\games\QuickMath.java:29: error: cannot find symbol
+    public void start(Stage primaryStage, Runnable onEndCallback) {
+                      ^
+  symbol:   class Stage
+  location: class QuickMath
+src\chatterify\games\QuickMath.java:5: error: package javafx.scene.control does not exist
+import javafx.scene.control.*;
+^
+src\chatterify\games\TicTacToe.java:3: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src\chatterify\games\TicTacToe.java:4: error: package javafx.scene.control does not exist
+import javafx.scene.control.Button;
+                           ^
+src\chatterify\games\TicTacToe.java:5: error: package javafx.scene.control does not exist
+import javafx.scene.control.Label;
+                           ^
+src\chatterify\games\TicTacToe.java:6: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.GridPane;
+                          ^
+src\chatterify\games\TicTacToe.java:7: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.VBox;
+                          ^
+src\chatterify\games\TicTacToe.java:8: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src\chatterify\games\TicTacToe.java:16: error: cannot find symbol
+    private Button[][] buttons = new Button[3][3];
+            ^
+  symbol:   class Button
+  location: class TicTacToe
+src\chatterify\games\TicTacToe.java:18: error: cannot find symbol
+    private Label statusLabel;
+            ^
+  symbol:   class Label
+  location: class TicTacToe
+src\chatterify\games\TicTacToe.java:22: error: cannot find symbol
+    public void start(Stage primaryStage, Runnable onEndCallback) {
+                      ^
+  symbol:   class Stage
+  location: class TicTacToe
+src\chatterify\games\TicTacToe.java:69: error: cannot find symbol
+    private void handleButtonClick(Button button, int row, int col) {
+                                   ^
+  symbol:   class Button
+  location: class TicTacToe
+src\chatterify\Main.java:26: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src\chatterify\Main.java:34: error: cannot find symbol
+        VBox root = new VBox(10);
+        ^
+  symbol:   class VBox
+  location: class Main
+src\chatterify\Main.java:34: error: cannot find symbol
+        VBox root = new VBox(10);
+                        ^
+  symbol:   class VBox
+  location: class Main
+src\chatterify\Main.java:38: error: cannot find symbol
+        chatDisplay = new TextArea();
+                          ^
+  symbol:   class TextArea
+  location: class Main
+src\chatterify\Main.java:45: error: cannot find symbol
+        ScrollPane scrollPane = new ScrollPane(chatDisplay);
+        ^
+  symbol:   class ScrollPane
+  location: class Main
+src\chatterify\Main.java:45: error: cannot find symbol
+        ScrollPane scrollPane = new ScrollPane(chatDisplay);
+                                    ^
+  symbol:   class ScrollPane
+  location: class Main
+src\chatterify\Main.java:48: error: package ScrollPane does not exist
+        scrollPane.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
+                                           ^
+src\chatterify\Main.java:51: error: cannot find symbol
+        HBox inputBox = new HBox(10);
+        ^
+  symbol:   class HBox
+  location: class Main
+src\chatterify\Main.java:51: error: cannot find symbol
+        HBox inputBox = new HBox(10);
+                            ^
+  symbol:   class HBox
+  location: class Main
+src\chatterify\Main.java:52: error: cannot find symbol
+        userInput = new TextField();
+                        ^
+  symbol:   class TextField
+  location: class Main
+src\chatterify\Main.java:56: error: cannot find symbol
+        Button sendButton = new Button("Send");
+        ^
+  symbol:   class Button
+  location: class Main
+src\chatterify\Main.java:56: error: cannot find symbol
+        Button sendButton = new Button("Send");
+                                ^
+  symbol:   class Button
+  location: class Main
+src\chatterify\Main.java:70: error: cannot find symbol
+        Scene scene = new Scene(root, 600, 600);
+        ^
+  symbol:   class Scene
+  location: class Main
+src\chatterify\Main.java:70: error: cannot find symbol
+        Scene scene = new Scene(root, 600, 600);
+                          ^
+  symbol:   class Scene
+  location: class Main
+src\chatterify\Main.java:116: error: cannot find symbol
+        game.start(new Stage(), () -> {
+                       ^
+  symbol:   class Stage
+  location: class Main
+src\chatterify\Main.java:125: error: cannot find symbol
+        game.start(new Stage(), () -> {
+                       ^
+  symbol:   class Stage
+  location: class Main
+src\chatterify\Main.java:134: error: cannot find symbol
+        game.start(new Stage(), () -> {
+                       ^
+  symbol:   class Stage
+  location: class Main
+src\chatterify\Main.java:142: error: cannot find symbol
+        Platform.runLater(() -> {
+        ^
+  symbol:   variable Platform
+  location: class Main
+src\chatterify\Main.java:153: error: cannot find symbol
+                Platform.runLater(() -> {
+                ^
+  symbol:   variable Platform
+  location: class Main
+src\chatterify\Main.java:165: error: cannot find symbol
+        launch(args);
+        ^
+  symbol:   method launch(String[])
+  location: class Main
+src\chatterify\games\GuessWord.java:45: error: cannot find symbol
+        VBox root = new VBox(20);
+        ^
+  symbol:   class VBox
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:45: error: cannot find symbol
+        VBox root = new VBox(20);
+                        ^
+  symbol:   class VBox
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:48: error: cannot find symbol
+        Label titleLabel = new Label("Guess the Word");
+        ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:48: error: cannot find symbol
+        Label titleLabel = new Label("Guess the Word");
+                               ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:51: error: cannot find symbol
+        wordLabel = new Label(String.valueOf(displayWord));
+                        ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:54: error: cannot find symbol
+        guessedLabel = new Label("Guessed letters: ");
+                           ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:57: error: cannot find symbol
+        Label instructionLabel = new Label("Enter a letter:");
+        ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:57: error: cannot find symbol
+        Label instructionLabel = new Label("Enter a letter:");
+                                     ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:60: error: cannot find symbol
+        letterField = new TextField();
+                          ^
+  symbol:   class TextField
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:65: error: cannot find symbol
+        guessButton = new Button("Guess Letter");
+                          ^
+  symbol:   class Button
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:69: error: cannot find symbol
+        backButton = new Button("Back to Chat");
+                         ^
+  symbol:   class Button
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:77: error: cannot find symbol
+                                new Label(), instructionLabel, letterField, 
+                                    ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:80: error: cannot find symbol
+        Scene scene = new Scene(root, 400, 500);
+        ^
+  symbol:   class Scene
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:80: error: cannot find symbol
+        Scene scene = new Scene(root, 400, 500);
+                          ^
+  symbol:   class Scene
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:159: error: cannot find symbol
+        VBox resultRoot = new VBox(20);
+        ^
+  symbol:   class VBox
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:159: error: cannot find symbol
+        VBox resultRoot = new VBox(20);
+                              ^
+  symbol:   class VBox
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:162: error: cannot find symbol
+        Label resultLabel = new Label("Congratulations!");
+        ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:162: error: cannot find symbol
+        Label resultLabel = new Label("Congratulations!");
+                                ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:165: error: cannot find symbol
+        Label wordLabel = new Label("The word was: " + targetWord.toUpperCase());
+        ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:165: error: cannot find symbol
+        Label wordLabel = new Label("The word was: " + targetWord.toUpperCase());
+                              ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:168: error: cannot find symbol
+        Label messageLabel = new Label("You won!");
+        ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:168: error: cannot find symbol
+        Label messageLabel = new Label("You won!");
+                                 ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:171: error: cannot find symbol
+        Button finishButton = new Button("Back to Chat");
+        ^
+  symbol:   class Button
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:171: error: cannot find symbol
+        Button finishButton = new Button("Back to Chat");
+                                  ^
+  symbol:   class Button
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:180: error: cannot find symbol
+        Scene resultScene = new Scene(resultRoot, 400, 300);
+        ^
+  symbol:   class Scene
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:180: error: cannot find symbol
+        Scene resultScene = new Scene(resultRoot, 400, 300);
+                                ^
+  symbol:   class Scene
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:185: error: cannot find symbol
+        VBox resultRoot = new VBox(20);
+        ^
+  symbol:   class VBox
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:185: error: cannot find symbol
+        VBox resultRoot = new VBox(20);
+                              ^
+  symbol:   class VBox
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:188: error: cannot find symbol
+        Label resultLabel = new Label("Game Over!");
+        ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:188: error: cannot find symbol
+        Label resultLabel = new Label("Game Over!");
+                                ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:191: error: cannot find symbol
+        Label wordLabel = new Label("The word was: " + targetWord.toUpperCase());
+        ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:191: error: cannot find symbol
+        Label wordLabel = new Label("The word was: " + targetWord.toUpperCase());
+                              ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:194: error: cannot find symbol
+        Label messageLabel = new Label("Better luck next time!");
+        ^
+  symbol:   class Label
+  location: class GuessWord
+src\chatterify\games\GuessWord.java:194: error: cannot find symbol
+        Label messageLabel = new Label("Better luck next time!");
+                                 ^
+  symbol:   class Label
+  location: class GuessWord
+100 errors
+only showing the first 100 errors, of 141 total; use -Xmaxerrs if you would like to see more

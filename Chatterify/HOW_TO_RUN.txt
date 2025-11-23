@@ -1,0 +1,110 @@
+================================================================================
+                    CHATTERIFY - HOW TO RUN (NO MAVEN)
+================================================================================
+
+PROJECT STATUS: ✓ Maven removed, Java-only setup complete
+
+WHAT WAS DONE:
+--------------
+✓ Removed Maven (pom.xml, run.bat, run.sh)
+✓ Fixed compilation errors in game files
+✓ Removed emoji characters causing encoding issues
+✓ Created new batch files for compilation and execution
+✓ All Java source code is intact and ready to run
+
+FILES AVAILABLE:
+----------------
+1. compile_and_run.bat    - Main script (requires JavaFX SDK)
+2. run_simple.bat         - Attempted simple run (won't work without JavaFX)
+3. README_NO_MAVEN.md     - Detailed instructions
+4. src/                   - All Java source files
+
+CURRENT ISSUE:
+--------------
+Your Java 17 installation does NOT include JavaFX (this is normal).
+JavaFX is required for the GUI to work.
+
+TO RUN THE PROJECT - CHOOSE ONE OPTION:
+========================================
+
+OPTION 1: Download JavaFX SDK (Recommended)
+--------------------------------------------
+1. Download JavaFX SDK from: https://gluonhq.com/products/javafx/
+   - Choose: JavaFX Windows SDK (version 17 or 11)
+   - File will be named something like: openjfx-17_windows-x64_bin-sdk.zip
+
+2. Extract the ZIP file to a folder, for example:
+   C:\javafx-sdk-17
+
+3. Edit compile_and_run.bat:
+   - Open it in Notepad
+   - Find line: set JAVAFX_PATH=C:\javafx-sdk-17\lib
+   - Change it to match YOUR JavaFX location
+
+4. Run: compile_and_run.bat
+
+OPTION 2: Use an IDE (Easier)
+------------------------------
+1. Install IntelliJ IDEA Community (free) or Eclipse
+
+2. Import this project:
+   - File → Open → Select the Chatterify folder
+
+3. Configure JavaFX:
+   - IntelliJ: File → Project Structure → Libraries → Add JavaFX
+   - Eclipse: Right-click project → Build Path → Add External JARs
+
+4. Run Main.java
+
+OPTION 3: Install JDK with JavaFX Included
+-------------------------------------------
+1. Download Azul Zulu FX JDK from: https://www.azul.com/downloads/
+   - Choose: Java 17 FX (includes JavaFX)
+
+2. Install it and set as your default JDK
+
+3. Run: run_simple.bat
+
+PROJECT STRUCTURE:
+------------------
+Chatterify/
+├── src/
+│   └── chatterify/
+│       ├── Main.java              # Entry point
+│       ├── ChatBot.java           # Chatbot logic
+│       ├── games/
+│       │   ├── TicTacToe.java     # Tic Tac Toe game
+│       │   ├── QuickMath.java     # Quick Math game
+│       │   └── GuessWord.java     # Guess the Word game
+│       ├── data/
+│       │   └── DataManager.java   # Score management
+│       └── network/
+│           └── QuoteFetcher.java  # Quote fetching
+├── compile_and_run.bat            # Main run script
+├── run_simple.bat                 # Simple run attempt
+└── README_NO_MAVEN.md             # Detailed guide
+
+WHAT THE APPLICATION DOES:
+--------------------------
+- Interactive chatbot with JavaFX GUI
+- Three mini-games:
+  1. Tic Tac Toe - Classic X/O game
+  2. Quick Math - Arithmetic challenge (5 questions)
+  3. Guess the Word - Word guessing game
+- Saves scores to chatterify_scores.txt
+- Fetches motivational quotes from online API
+
+QUICK TEST (After JavaFX Setup):
+---------------------------------
+1. Run compile_and_run.bat
+2. Application window should open
+3. Type "1" or "tic tac toe" to play Tic Tac Toe
+4. Type "2" or "quick math" for math game
+5. Type "3" or "guess word" for word game
+
+NEED HELP?
+----------
+Read README_NO_MAVEN.md for detailed instructions with screenshots
+and troubleshooting tips.
+
+================================================================================
